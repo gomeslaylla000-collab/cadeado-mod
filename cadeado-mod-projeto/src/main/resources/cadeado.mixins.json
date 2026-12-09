@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "com.cadeado.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "BlockMixin",
+    "EndermanEntityMixin",
+    "ExplosionMixin",
+    "PistonBlockMixin",
+    "TntBlockMixin",
+    "WorldMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}

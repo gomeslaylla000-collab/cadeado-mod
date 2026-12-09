@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "cadeado",
+  "version": "1.1.0",
+  "name": "Cadeado e Chave",
+  "description": "Trave areas no plano YZ com um cadeado: elas ficam indestrutiveis (explosoes, fogo, fluidos, pistoes...) e so abrem com a chave.",
+  "environment": "*",
+  "entrypoints": { "main": ["com.cadeado.CadeadoMod"] },
+  "mixins": ["cadeado.mixins.json"],
+  "depends": { "fabricloader": ">=0.15.0", "minecraft": "~1.21.1", "fabric-api": "*" }
+}
